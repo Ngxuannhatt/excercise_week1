@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Murach's Java Servlets and JSP</title>
+    <link rel="stylesheet" href="styles/main.css?v=1" type="text/css"/>
+
+</head>
+<body>
+    <img src="images/Murach.png" alt="Murach Logo" class="logo">
+    <h1>Survey</h1>
+    <p>To join our email list, enter your name and
+        email address below.</p>
+    <h2> Your information</h2>
+    <form action="emailList" method="post">
+        <input type="hidden" name="action" value="add">
+
+        <label>Email:</label>
+        <input type="email" name="email" required><br>
+
+        <label>First Name:</label>
+        <input type="text" name="firstName" required><br>
+
+        <label>Last Name:</label>
+        <input type="text" name="lastName" required><br>
+
+
+
+        <input type="submit" value="Submit" id="submit">
+    </form>
+
+</body>
+</html>
